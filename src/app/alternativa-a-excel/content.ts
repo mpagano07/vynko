@@ -4,13 +4,17 @@ export const content: SeoLandingContent = {
   slug: 'alternativa-a-excel',
   metaTitle: 'Sistema de gestión para reemplazar Excel',
   metaDescription:
-    'Cómo dejar Excel sin perder el inventario: importá tu planilla y pasá a un sistema que se actualiza solo, con alertas de reposición. Probá gratis.',
+    'Dejá Excel sin perder tu inventario: importá tu planilla y pasá a un sistema que se actualiza solo, con alertas y reportes. Probá gratis.',
   keywords: [
     'alternativa a Excel',
     'dejar de usar Excel para el stock',
     'control de stock sin planillas',
     'software en lugar de Excel',
     'administrar negocio sin Excel',
+    'migrar de Excel a sistema de gestión',      // NUEVO: intención de migración
+    'software vs Excel para inventario',         // NUEVO: comparación directa
+    'mejor que Excel para control de stock',     // NUEVO: alternativa superior
+    'pasar de planilla a sistema',               // NUEVO: acción concreta
   ],
   badge: 'Alternativa a Excel',
   h1: 'Dejá Excel: un sistema de gestión que se actualiza solo',
@@ -176,6 +180,18 @@ export const content: SeoLandingContent = {
     {
       q: '¿Necesito instalar algo?',
       a: 'No. Funciona desde el navegador y desde el celular, sin instalar programas.',
+    },
+    {
+      q: '¿Cuál es la mejor alternativa a Excel para control de stock?',
+      a: 'Para comercios, la mejor alternativa es un sistema que haga lo mismo que tu planilla (lista de productos, stock, precios) pero que se actualice solo con cada venta. Vynko hace eso y suma alertas, reportes y trabajo en equipo.',
+    },
+    {
+      q: '¿Cómo migrar de Excel a un sistema de gestión?',
+      a: 'Exportá tu planilla a CSV, subila a Vynko y en minutos tenés el catálogo cargado. No hay que mapear columnas: el sistema detecta producto, código, precio y stock solo.',
+    },
+    {
+      q: '¿Un software es mejor que Excel para inventario?',
+      a: 'Sí, si vendés todos los días. Excel requiere carga manual y no avisa nada. Un sistema como Vynko descuenta stock al vender, alerta antes de que falte y muestra reportes sin armar tablas dinámicas.',
     },
   ],
   related: [
