@@ -4,13 +4,17 @@ export const content: SeoLandingContent = {
   slug: 'control-de-stock',
   metaTitle: 'Control de stock e inventario en tiempo real',
   metaDescription:
-    'Cómo controlar el stock sin planillas: escaneá con el celular, recibí alertas de reposición y mirá el inventario real en tiempo real. Probá gratis.',
+    'Control de stock en tiempo real: escaneá con el celular, alertas de reposición automáticas e inventario actualizado al instante. Probá gratis sin tarjeta.',
   keywords: [
     'control de stock',
     'sistema de control de stock',
     'programa de inventario para almacenes',
     'control de inventario pequeños comercios',
     'software de stock Argentina',
+    'sistema de inventario en tiempo real',
+    'software para control de stock y ventas',
+    'app para control de inventario',
+    'cómo controlar el stock de un negocio',
   ],
   badge: 'Control de stock',
   h1: 'Control de stock para tu negocio: inventario en tiempo real',
@@ -98,7 +102,7 @@ export const content: SeoLandingContent = {
   ],
   comparisonTitle: 'Controlar el stock en Excel y en Vynko',
   comparisonIntro:
-    'La diferencia no es dónde anotá el stock, sino si el número que ves hace 5 minutos sigue siendo el número real.',
+    'La diferencia no es dónde anotás el stock, sino si el número que ves hace 5 minutos sigue siendo el número real.',
   comparison: [
     {
       label: 'Stock actualizado',
@@ -169,6 +173,22 @@ export const content: SeoLandingContent = {
     {
       q: '¿Cuánto tarda la puesta en marcha?',
       a: 'La mayoría de los comercios importa su catálogo y queda operando en menos de 5 minutos.',
+    },
+    {
+      q: '¿Qué es un sistema de control de stock?',
+      a: 'Es una herramienta que registra entradas, salidas y existencias de productos en tiempo real. Vynko lo hace escaneando códigos de barras y te avisa antes de que falte mercadería.',
+    },
+    {
+      q: '¿Cómo se hace el control de inventario sin planillas?',
+      a: 'Importás tu catálogo actual a Vynko, definís stock mínimo por producto y cada venta/compra actualiza el inventario solo. Las alertas te avisan qué reponer.',
+    },
+    {
+      q: '¿Cuál es el mejor programa para control de stock en Argentina?',
+      a: 'Depende de tu tamaño. Para PyMEs y comercios, Vynko combina stock en tiempo real, caja, varias sucursales y precios en pesos, con prueba gratis sin tarjeta.',
+    },
+    {
+      q: '¿Cómo llevar el control de stock en Excel vs sistema?',
+      a: 'En Excel actualizás a mano y las fórmulas se rompen. En Vynko el stock se descuenta solo en cada venta, hay alertas automáticas y el historial no se pierde.',
     },
   ],
   related: [

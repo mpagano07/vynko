@@ -4,13 +4,16 @@ export const content: SeoLandingContent = {
   slug: 'software-gestion-argentina',
   metaTitle: 'Sistema de gestión para comercios en Argentina',
   metaDescription:
-    'Sistema de gestión para pequeños comercios en Argentina: stock en tiempo real, ventas y caja, varias sucursales y precios en pesos. Probá Vynko gratis.',
+    'Sistema de gestión para comercios en Argentina: stock real, caja, varias sucursales y precios en pesos. Soporte en español. Probá gratis sin tarjeta.',
   keywords: [
     'software de gestión para comercios en Argentina',
-    'sistema de stock para varias sucursales',
-    'software de gestión PyME Argentina',
+    'sistema de gestión PyME Argentina',
+    'software de stock para varias sucursales',
     'sistema de ventas Argentina',
     'programa de gestión para comercios',
+    'ERP para pequeñas empresas Argentina',
+    'software gestión comercial en pesos',
+    'sistema para PyME con sucursales',
   ],
   badge: 'Gestión en Argentina',
   h1: 'Sistema de gestión para pequeños comercios en Argentina',
@@ -166,8 +169,20 @@ export const content: SeoLandingContent = {
       a: 'Sí. Importás tu Excel de productos y precios y arrancás con todo cargado.',
     },
     {
-      q: '¿Necesito tarjeta de crédito para probar?',
-      a: 'No. Empezás la prueba gratis sin tarjeta y cancelás cuando quieras.',
+      q: '¿Qué sistema de gestión usan las PyMEs en Argentina?',
+      a: 'Muchas PyMEs usan planillas o ERPs complejos. Vynko es una alternativa ligera: stock, caja y sucursales en una sola herramienta, sin implementaciones de meses.',
+    },
+    {
+      q: '¿Cuánto cuesta un software de gestión para comercio?',
+      a: 'Vynko arranca en $19.900/mes (plan Starter) con stock, ventas y caja. El plan Business ($29.900/mes) suma sucursales y usuarios ilimitados. Enterprise ($120.000/mes) es a medida. Sin contratos ni tarjeta para probar.',
+    },
+    {
+      q: '¿Sirve un software de gestión para varias sucursales?',
+      a: 'Sí. Vynko Business permite hasta 5 sucursales con stock independiente, transferencias entre locales y reportes consolidados.',
+    },
+    {
+      q: '¿Cómo elegir un sistema de gestión para mi negocio?',
+      a: 'Busca: precios en pesos, soporte en español, prueba gratis sin tarjeta, que maneje stock+caja+sucursales y que el equipo pueda usar sin capacitación larga.',
     },
   ],
   related: [
