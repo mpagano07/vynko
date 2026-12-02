@@ -56,13 +56,13 @@ export const SEO_LANDING_PAGES = [
     slug: 'alternativa-a-excel',
     label: 'Alternativa a Excel',
     summary: 'Dejá la planilla: un sistema que se actualiza solo y no depende de fórmulas.',
-    lastModified: '2026-11-29',
+    lastModified: '2026-12-02',
   },
   {
     slug: 'software-gestion-argentina',
     label: 'Gestión en Argentina',
     summary: 'Stock, caja y varias sucursales en pesos, con soporte en español.',
-    lastModified: '2026-11-29',
+    lastModified: '2026-12-02',
   },
   {
     slug: 'importar-productos-mercadolibre-tiendanube',

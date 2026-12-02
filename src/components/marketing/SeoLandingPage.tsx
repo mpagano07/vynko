@@ -97,9 +97,6 @@ export default async function SeoLandingPage({ content }: Props) {
                 <Link href="#precios" className="text-sm text-gray-400 hover:text-white transition-colors">
                   Precios
                 </Link>
-                <Link href="/#demo" className="text-sm text-gray-400 hover:text-white transition-colors">
-                  Ver demo
-                </Link>
                 <Link href="#roi" className="text-sm text-gray-400 hover:text-white transition-colors">
                   Calculá cuánto podés ahorrar
                 </Link>
@@ -157,10 +154,10 @@ export default async function SeoLandingPage({ content }: Props) {
                   <span className="text-center leading-tight">Comenzar gratis{trialDays ? ` — ${trialDays} días de prueba` : ''}</span>
                 </Link>
                 <Link
-                  href="/#demo"
+                  href="#precios"
                   className="inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-2.5 sm:py-3 bg-gray-900 hover:bg-gray-800 text-gray-200 font-semibold rounded-xl border border-gray-800 transition-colors text-sm sm:text-base"
                 >
-                  Ver demo interactiva
+                  Ver precios
                 </Link>
               </div>
               <p className="mt-3 text-xs text-gray-400">
@@ -655,10 +652,10 @@ export default async function SeoLandingPage({ content }: Props) {
       >
         <div className="grid grid-cols-2 gap-2">
           <Link
-            href="/#demo"
+            href="#precios"
             className="flex items-center justify-center gap-1.5 py-3 px-3 rounded-xl border border-gray-700 bg-gray-900 text-xs sm:text-sm font-semibold text-gray-200 transition-colors hover:border-indigo-500/50 hover:text-white"
           >
-            Probar demo
+            Ver precios
           </Link>
           <Link
             href="/auth/signup"

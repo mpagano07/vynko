@@ -226,8 +226,8 @@ export default async function PreciosPage() {
                 <Link href="/#soluciones" className="text-sm text-gray-400 hover:text-white transition-colors">
                   Soluciones
                 </Link>
-                <Link href="/#demo" className="text-sm text-gray-400 hover:text-white transition-colors">
-                  Ver demo
+                <Link href="#planes" className="text-sm text-gray-400 hover:text-white transition-colors">
+                  Planes
                 </Link>
                 <Link href="/#roi" className="text-sm text-gray-400 hover:text-white transition-colors">
                   Calculá cuánto podés ahorrar
