@@ -2,7 +2,7 @@ import type { SeoLandingContent } from '@/lib/marketing/seo-landing';
 
 export const content: SeoLandingContent = {
   slug: 'alternativa-a-excel',
-  metaTitle: 'Sistema de gestión para reemplazar Excel',
+  metaTitle: 'Alternativa a Excel para controlar tu stock',
   metaDescription:
     'Dejá Excel sin perder tu inventario: importá tu planilla y pasá a un sistema que se actualiza solo, con alertas y reportes. Probá gratis.',
   keywords: [
@@ -11,10 +11,10 @@ export const content: SeoLandingContent = {
     'control de stock sin planillas',
     'software en lugar de Excel',
     'administrar negocio sin Excel',
-    'migrar de Excel a sistema de gestión',      // NUEVO: intención de migración
-    'software vs Excel para inventario',         // NUEVO: comparación directa
-    'mejor que Excel para control de stock',     // NUEVO: alternativa superior
-    'pasar de planilla a sistema',               // NUEVO: acción concreta
+    'migrar de Excel a sistema de gestión',
+    'software vs Excel para inventario',
+    'mejor que Excel para control de stock',
+    'pasar de planilla a sistema',
   ],
   badge: 'Alternativa a Excel',
   h1: 'Dejá Excel: un sistema de gestión que se actualiza solo',

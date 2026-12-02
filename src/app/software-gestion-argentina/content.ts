@@ -2,7 +2,7 @@ import type { SeoLandingContent } from '@/lib/marketing/seo-landing';
 
 export const content: SeoLandingContent = {
   slug: 'software-gestion-argentina',
-  metaTitle: 'Sistema de gestión para comercios en Argentina',
+  metaTitle: 'Software de gestión para comercios en Argentina',
   metaDescription:
     'Sistema de gestión para comercios en Argentina: stock real, caja, varias sucursales y precios en pesos. Soporte en español. Probá gratis sin tarjeta.',
   keywords: [

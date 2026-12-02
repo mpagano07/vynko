@@ -1,6 +1,18 @@
-// El `openGraph` propio de esta landing reemplaza (merge superficial) el del
-// layout raiz y pierde su card generado. Este re-export a nivel de segmento
-// vuelve a aportar la imagen (file-based tiene prioridad sobre metadata).
-export const runtime = 'nodejs';
+import {
+  OG_IMAGE_CONTENT_TYPE,
+  OG_IMAGE_SIZE,
+  createMarketingOgImage,
+} from '@/lib/marketing/og-image';
 
-export { default, alt, size, contentType } from '@/app/opengraph-image';
+export const runtime = 'nodejs';
+export const alt = 'Vynko: alternativa a Excel para gestion de stock';
+export const size = OG_IMAGE_SIZE;
+export const contentType = OG_IMAGE_CONTENT_TYPE;
+
+export default function OpengraphImage() {
+  return createMarketingOgImage({
+    kicker: 'Alternativa a Excel',
+    title: 'Deja Excel sin perder tu inventario',
+    pills: ['Importa tu planilla', 'Stock automatico', 'Reportes listos'],
+  });
+}
